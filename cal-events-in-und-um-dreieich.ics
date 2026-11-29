@@ -553,17 +553,6 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
-UID:fea7f28d-e930-5c56-beeb-aad4e20a887d@events-dreieich
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261201
-SUMMARY:—>🎅🏼Adventsmarkt Seligenstadt (28.11. - 2o.12.2o26)
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DESCRIPTION:Adventsmarkt Seligenstadt\nwww.deutsche-fachwerkstrasse.de/The
- men/Weihnachtsmaerkte.html
-END:VEVENT
-BEGIN:VEVENT
 UID:3843c5ea-3501-5f57-986c-935ef09a7eba@events-dreieich
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261128
@@ -572,17 +561,6 @@ SUMMARY:🎅🏼Adventsmarkt Rembrücken
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 DESCRIPTION:Platz vor der Alten Schule\, Hauptstraße 23\nBeginn 14:00 Uhr
-END:VEVENT
-BEGIN:VEVENT
-UID:98beea32-e2cd-5c24-a5b9-7ccf8e9e4406@events-dreieich
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261130
-SUMMARY:🎅🏼Höchster Weihnachtsmarkt Frankfurt-Höchst
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DESCRIPTION:Höchster Weihnachtsmarkt Frankfurt-Höchst\nwww.deutsche-fach
- werkstrasse.de/Themen/Weihnachtsmaerkte.html
 END:VEVENT
 BEGIN:VEVENT
 UID:0f202389-cbe5-525d-9b12-04e30f2a86c9@events-dreieich
@@ -672,17 +650,6 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 DESCRIPTION:Der japanische Weihnachtsmarkt im Büsing Palais Offenbach\nHe
  rrnstraße 82\, 63065 Offenbach\nVeranstalter: Japanisches Kultur und Spr
  achzentrum e. V.\nwww.main-kurisumasu.de
-END:VEVENT
-BEGIN:VEVENT
-UID:da261e1c-0dae-544d-94f7-9b88b9609c94@events-dreieich
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261221
-SUMMARY:<—🎅🏼Adventsmarkt Seligenstadt (28.11. - 2o.12.2o26)
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DESCRIPTION:Adventsmarkt Seligenstadt\nwww.deutsche-fachwerkstrasse.de/The
- men/Weihnachtsmaerkte.html
 END:VEVENT
 BEGIN:VEVENT
 UID:49fa26bd-a1d0-59bc-9d4c-c9badc21fd92@events-dreieich
