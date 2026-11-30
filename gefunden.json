@@ -60,6 +60,13 @@
    "url": "https://www.darmstadt-guide.de/veranstaltungen/"
   },
   {
+   "key": "adventsmarkt-seligenstadt-2026",
+   "start": "2026-11-28",
+   "ende": "2026-12-20",
+   "url": "https://www.deutsche-fachwerkstrasse.de/Themen/Weihnachtsmaerkte.html",
+   "vorlage": "adventsmarkt-seligenstadt"
+  },
+  {
    "key": "main-kurisumasu-2026",
    "start": "2026-12-12",
    "ende": "2026-12-13",
@@ -95,7 +102,7 @@
    "pre": "",
    "stadt": "langen",
    "url": "https://www.langen.de/de/feste-und-maerkte.html",
-   "ab": "2026-11-29"
+   "ab": "2026-11-30"
   },
   {
    "key": "auto|heusenstamm|winterzauber|2026-12-28",
@@ -105,7 +112,7 @@
    "pre": "",
    "stadt": "heusenstamm",
    "url": "https://www.heusenstamm.de/de/freizeit-und-kultur/veranstaltungen/veranstaltungskalender",
-   "ab": "2026-11-29"
+   "ab": "2026-11-30"
   }
  ]
 }

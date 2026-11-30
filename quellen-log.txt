@@ -1,4 +1,4 @@
-# Lauf vom 2026-11-29
+# Lauf vom 2026-11-30
 KEIN TREFFER https://www.gewerbeverein-langen.de/verkaufsoffener-sonntag/
 OK laternenfest-bad-homburg-2027 2027-08-27 bis 2027-08-30
 OK laternenfest-bad-homburg-2027 2027-08-27 bis 2027-08-30
@@ -13,7 +13,7 @@ OK weihnachtsmarkt-darmstadt-2026 2026-11-16 bis 2026-12-23
 OK heinerfest-2026 2026-07-02 bis 2026-07-06
 OK schlossgrabenfest-2026 2026-05-21 bis 2026-05-24
 KEIN TREFFER https://www.deutsche-fachwerkstrasse.de/Themen/Weihnachtsmaerkte.html
-KEIN TREFFER https://www.deutsche-fachwerkstrasse.de/Themen/Weihnachtsmaerkte.html
+OK adventsmarkt-seligenstadt-2026 2026-11-28 bis 2026-12-20
 OK main-kurisumasu-2026 2026-12-12 bis 2026-12-13
 KEIN TREFFER https://www.klimaenergie-frm.de/Streuobst/Streuobst-Portal/Aktionskalender/
 OK gluehaepplerfest-2026-12-18 2026-12-18 bis 2026-12-18
@@ -21,47 +21,47 @@ KEIN TREFFER https://www.klimaenergie-frm.de/Streuobst/Hessische-Apfelwein-und-O
 KEIN TREFFER https://www.klimaenergie-frm.de/Streuobst/Hessische-Apfelwein-und-Obstwiesenroute/Main-Kinzig/Aktionskalender/
 OK 1974 Zeichen https://www.buergerhaeuser-dreieich.de/kunsttage/aktuelles
 OK 13281 Zeichen https://www.buergerhaeuser-dreieich.de/programm
-OK 27421 Zeichen https://www.dietzenbach.de/Stadt-Rathaus/Stadt/Aktuelles/
-OK 8391 Zeichen https://www.neu-isenburg.de/rathaus_und_service/rathauspresse/
-OK 49012 Zeichen https://www.rodgau.de/de/aktuelles/pressemeldungen/
-OK 8438 Zeichen https://www.dreieich.de/freizeit-entdecken/kunst-kultur/feste-und-maerkte/
+OK 27440 Zeichen https://www.dietzenbach.de/Stadt-Rathaus/Stadt/Aktuelles/
+OK 8246 Zeichen https://www.neu-isenburg.de/rathaus_und_service/rathauspresse/
+OK 49016 Zeichen https://www.rodgau.de/de/aktuelles/pressemeldungen/
+OK 8442 Zeichen https://www.dreieich.de/freizeit-entdecken/kunst-kultur/feste-und-maerkte/
 OK 20850 Zeichen https://www.langen.de/de/feste-und-maerkte.html
 AUTO Weihnachtsmarkt Langen 2027-05-02 bis 2027-05-02
-OK 6201 Zeichen https://www.muehlheim.de/veranstaltungskalender
-OK 18096 Zeichen https://www.dreieich.de/rathaus-service/presse-medien/pressemitteilungen/
-OK 18096 Zeichen https://www.dreieich.de/rathaus-service/presse-medien/newsroom/
-OK 4863 Zeichen https://www.egelsbach.de/rathaus-politik/aktuelles/
-OK 4860 Zeichen https://www.egelsbach.de/rathaus-politik/aktuelles/veranstaltungskalender/
-OK 7016 Zeichen https://www.neu-isenburg.de/kultur-und-freizeit/veranstaltungskalender/
-OK 31696 Zeichen https://www.heusenstamm.de/de/buerger-und-stadt/pressecenter/aktuelle-meldungen
-OK 48956 Zeichen https://www.heusenstamm.de/de/freizeit-und-kultur/veranstaltungen/veranstaltungskalender
+OK 6202 Zeichen https://www.muehlheim.de/veranstaltungskalender
+OK 17951 Zeichen https://www.dreieich.de/rathaus-service/presse-medien/pressemitteilungen/
+OK 17951 Zeichen https://www.dreieich.de/rathaus-service/presse-medien/newsroom/
+OK 4867 Zeichen https://www.egelsbach.de/rathaus-politik/aktuelles/
+OK 4864 Zeichen https://www.egelsbach.de/rathaus-politik/aktuelles/veranstaltungskalender/
+OK 7072 Zeichen https://www.neu-isenburg.de/kultur-und-freizeit/veranstaltungskalender/
+OK 31777 Zeichen https://www.heusenstamm.de/de/buerger-und-stadt/pressecenter/aktuelle-meldungen
+OK 48491 Zeichen https://www.heusenstamm.de/de/freizeit-und-kultur/veranstaltungen/veranstaltungskalender
 AUTO Winterzauber Heusenstamm 2026-12-28 bis 2026-12-29
 OK 5757 Zeichen https://www.heusenstamm.de/de/freizeit-und-kultur/veranstaltungen/regelmaessige-veranstaltungen
-OK 17748 Zeichen https://www.langen.de/de/pressemitteilungen.html
-FEHLER https://www.langen.de/de/aktuelles-aus-dem-rathaus.html: <urlopen error timed out>
-UEBERSPRUNGEN (Server antwortet nicht) https://www.langen.de/de/aktuelles-kultur-freizeit.html
-OK 30179 Zeichen https://www.hainburg.de/rathaus-politik/aktuelles/pressemitteilungen/
-OK 8438 Zeichen https://www.hainburg.de/kultur-freizeit/vereine/veranstaltungskalender/
+OK 18312 Zeichen https://www.langen.de/de/pressemitteilungen.html
+OK 15860 Zeichen https://www.langen.de/de/aktuelles-aus-dem-rathaus.html
+OK 14858 Zeichen https://www.langen.de/de/aktuelles-kultur-freizeit.html
+OK 30309 Zeichen https://www.hainburg.de/rathaus-politik/aktuelles/pressemitteilungen/
+OK 8440 Zeichen https://www.hainburg.de/kultur-freizeit/vereine/veranstaltungskalender/
 OK 2941 Zeichen https://www.mainhausen.de/
-OK 6318 Zeichen https://www.obertshausen.de/de/aktuelles-1/pressemitteilungen
+OK 6262 Zeichen https://www.obertshausen.de/de/aktuelles-1/pressemitteilungen
 OK 1191 Zeichen https://www.kultur-obertshausen.de/
-OK 4039 Zeichen https://roedermark.de/rathaus-politik/aktuelles/pressemitteilungen.html
-OK 2897 Zeichen https://roedermark.de/kultur-freizeit/veranstaltungskalender.html
-OK 5041 Zeichen https://www.seligenstadt.de/rathaus-und-politik/aktuelles/pressemitteilungen/
-OK 2020 Zeichen https://www.seligenstadt.de/freizeit-und-kultur/veranstaltungen/
-OK 5407 Zeichen https://www.unser-seligenstadt.de/veranstaltungskalender
-OK 29581 Zeichen https://www.dietzenbach.de/Kultur-Freizeit/Freizeit-Bewegung/Veranstaltungskalender/
-OK 7669 Zeichen https://www.muehlheim.de/rathaus-politik/aktuelles/aktuelle-meldungen/
-OK 3343 Zeichen https://www.rodgau.de/Leben/Freizeit/Veranstaltungskalender/
+OK 4164 Zeichen https://roedermark.de/rathaus-politik/aktuelles/pressemitteilungen.html
+OK 2692 Zeichen https://roedermark.de/kultur-freizeit/veranstaltungskalender.html
+OK 5128 Zeichen https://www.seligenstadt.de/rathaus-und-politik/aktuelles/pressemitteilungen/
+OK 2021 Zeichen https://www.seligenstadt.de/freizeit-und-kultur/veranstaltungen/
+OK 5445 Zeichen https://www.unser-seligenstadt.de/veranstaltungskalender
+OK 29620 Zeichen https://www.dietzenbach.de/Kultur-Freizeit/Freizeit-Bewegung/Veranstaltungskalender/
+OK 7671 Zeichen https://www.muehlheim.de/rathaus-politik/aktuelles/aktuelle-meldungen/
+OK 3346 Zeichen https://www.rodgau.de/Leben/Freizeit/Veranstaltungskalender/
 FEHLER https://www.mainhausen.de/events: HTTP Error 404: Not Found
-OK 54962 Zeichen https://www.deutsche-fachwerkstrasse.de/Themen/Weihnachtsmaerkte.html
+OK 42824 Zeichen https://www.deutsche-fachwerkstrasse.de/Themen/Weihnachtsmaerkte.html
 OK 3592 Zeichen https://www.deutsche-fachwerkstrasse.de/Regionalstrecken_Staedte/Vom-Rhein-zum-Main-und-Odenwald/Dreieich.html
 OK 5304 Zeichen https://www.deutsche-fachwerkstrasse.de/Regionalstrecken_Staedte/Vom-Rhein-zum-Main-und-Odenwald/Seligenstadt.html
 OK 3715 Zeichen https://www.deutsche-fachwerkstrasse.de/Regionalstrecken_Staedte/Vom-Rhein-zum-Main-und-Odenwald/Hanau-Steinheim.html
 OK 4102 Zeichen https://www.deutsche-fachwerkstrasse.de/Regionalstrecken_Staedte/Vom-Westerwald-ueber-Lahntal-und-Taunus-zum-Main/Oberursel.html
 OK 3496 Zeichen https://www.deutsche-fachwerkstrasse.de/Regionalstrecken_Staedte/Vom-Westerwald-ueber-Lahntal-und-Taunus-zum-Main/Kronberg-im-Taunus.html
 OK 5100 Zeichen https://www.deutsche-fachwerkstrasse.de/Regionalstrecken_Staedte/Vom-Westerwald-ueber-Lahntal-und-Taunus-zum-Main/Frankfurt-am-Main-Stadtteil-Hoechst.html
-OK 10786 Zeichen https://www.klimaenergie-frm.de/Streuobst/Hessische-Apfelwein-und-Obstwiesenroute/
+OK 10811 Zeichen https://www.klimaenergie-frm.de/Streuobst/Hessische-Apfelwein-und-Obstwiesenroute/
 OK 4396 Zeichen https://www.klimaenergie-frm.de/Streuobst/Hessische-Apfelwein-und-Obstwiesenroute/Zwischen-Main-Taunus/Aktionskalender/Veranstaltungen-M%C3%A4rkte/
 OK 5135 Zeichen https://www.klimaenergie-frm.de/Streuobst/Hessische-Apfelwein-und-Obstwiesenroute/Main-Kinzig/Aktionskalender/
 OK 6105 Zeichen https://www.klimaenergie-frm.de/Streuobst/Hessische-Apfelwein-und-Obstwiesenroute/Wetterau/Aktionskalender/Veranstaltungen-M%C3%A4rkte/
@@ -78,5 +78,5 @@ OK 1523 Zeichen https://www.heinerfest.de/
 OK 6732 Zeichen https://www.darmstadt-guide.de/veranstaltungen/
 OK 4342 Zeichen https://www.mainzer-johannisnacht.de/
 OK 5230 Zeichen https://diemainzerwinzer.de/sommerweinfeste/
-AUTO 2 Markt-Eintraege, GEFUNDEN 13
-VORSCHLAEGE 5 offen, davon 0 neu
+AUTO 2 Markt-Eintraege, GEFUNDEN 14
+VORSCHLAEGE 5 offen, davon 2 neu

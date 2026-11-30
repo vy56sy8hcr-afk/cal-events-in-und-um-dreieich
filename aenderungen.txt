@@ -1,6 +1,13 @@
 # Aenderungen der ICS, neueste oben. Zeile: von | bis | ? | Titel | Notiz
 # ENTFERNT = aus der ICS verschwunden (auch durch das wandernde Zeitfenster)
 
+== Stand 2026-11-30 ==
+NEU
+2026-11-28 | 2026-11-30 | ? | —>🎅🏼Adventsmarkt Seligenstadt (28.11. - 2o.12.2o26) | Adventsmarkt Seligenstadt\nwww.deutsche-fachwerkstrasse.de/Themen/Weihnachtsmaerkte.html
+2026-12-18 | 2026-12-20 | ? | <—🎅🏼Adventsmarkt Seligenstadt (28.11. - 2o.12.2o26) | Adventsmarkt Seligenstadt\nwww.deutsche-fachwerkstrasse.de/Themen/Weihnachtsmaerkte.html
+ENTFERNT
+2026-05-29 | 2026-06-01 | ? | 🎈Brunnenfest Oberursel
+
 == Stand 2026-11-29 ==
 ENTFERNT
 2026-11-28 | 2026-11-30 | ? | —>🎅🏼Adventsmarkt Seligenstadt (28.11. - 2o.12.2o26) | Adventsmarkt Seligenstadt\nwww.deutsche-fachwerkstrasse.de/Themen/Weihnachtsmaerkte.html
