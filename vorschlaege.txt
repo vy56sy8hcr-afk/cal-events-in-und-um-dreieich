@@ -1,12 +1,6 @@
-# Vorschlaege, Stand 2026-11-30. Neue Treffer werden unten angefuegt, alte bleiben stehen.
+# Vorschlaege, Stand 2026-12-01. Neue Treffer werden unten angefuegt, alte bleiben stehen.
 # Zeile mit #> = Hinweis zur Quelle. Die Zeile darunter kopierst du in eigene_termine.txt (Titel und Emoji anpassen).
 # Nicht gewollt? Begriff in ablehnungen.txt eintragen. Was im Kalender, in termine.json oder eigene_termine.txt steht, verschwindet von selbst.
-
-#> roedermark | Adventsmarkt | - | https://roedermark.de/rathaus-politik/aktuelles/pressemitteilungen.html | Kultur, Stadtleben Adventsmarkt: Vereinswelt bewirtet und belebt Mo. / 30.11.2026 Guter Zuspruch beim Klassiker in Ober-Roden – Und das nächste Rödermärker Budendorf folgt
-2026-11-30 | 2026-11-30 | ? | Adventsmarkt Rödermark | 
-
-#> roedermark | Nikolausmarkt | - | https://roedermark.de/rathaus-politik/aktuelles/pressemitteilungen.html | Budendorf folgt sogleich: Nikolausmarkt in… Weiterlesen Stadt & Politik „Orange Day“: Licht und Fahnen mahnen Mo. / 30.11.2026 Anti-Gewalt-Appell soll gesellschaftlich nachhallen
-2026-11-30 | 2026-11-30 | ? | Nikolausmarkt Rödermark | 
 
 #> heusenstamm | Kerb | - | https://www.heusenstamm.de/de/freizeit-und-kultur/veranstaltungen/veranstaltungskalender | 2027 HEUSENSTAMMER SOMMER: Kerb in Rembrücken — Kultur, Sport & Ehrenamt HEUSENSTAMMER SOMMER: Kerb in Rembrücken Kultur, Sport & Ehrenamt Dorfplatz Rembrücken,
 2027-09-11 | 2027-09-11 | ? | Kerb Heusenstamm | 
