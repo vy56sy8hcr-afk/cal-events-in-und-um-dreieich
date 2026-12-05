@@ -1,4 +1,4 @@
-# Vorschlaege, Stand 2026-12-04. Neue Treffer werden unten angefuegt, alte bleiben stehen.
+# Vorschlaege, Stand 2026-12-05. Neue Treffer werden unten angefuegt, alte bleiben stehen.
 # Zeile mit #> = Hinweis zur Quelle. Die Zeile darunter kopierst du in eigene_termine.txt (Titel und Emoji anpassen).
 # Nicht gewollt? Begriff in ablehnungen.txt eintragen. Was im Kalender, in termine.json oder eigene_termine.txt steht, verschwindet von selbst.
 
@@ -13,4 +13,7 @@
 
 #> heusenstamm | Mittelaltermarkt | - | https://www.heusenstamm.de/de/freizeit-und-kultur/veranstaltungen/veranstaltungskalender | Samstag, 09. Oktober 2027 Mittelaltermarkt — Kultur, Sport & Ehrenamt Mittelaltermarkt Kultur, Sport & Ehrenamt Schlossgelände, Im Herrngarten 1 09.10.2027 Infos folgen. Montag, 18.
 2027-10-09 | 2027-10-09 | ? | Mittelaltermarkt Heusenstamm | 
+
+#> dreieich | Oktoberfest | - | https://www.hsv-goetzenhain.de/oktoberfest | Link . Safe the Date: Oktoberfest 2027 voraussichtlich am 22.10.2027! Button Button Button Button Button Button Button Button Button Button Button Button Button Button
+2027-10-22 | 2027-10-22 | ? | Oktoberfest | 
 
