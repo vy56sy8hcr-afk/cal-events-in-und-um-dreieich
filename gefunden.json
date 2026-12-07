@@ -95,16 +95,6 @@
  ],
  "auto": [
   {
-   "key": "auto|heusenstamm|winterzauber|2026-12-28",
-   "start": "2026-12-28",
-   "ende": "2026-12-29",
-   "name": "Winterzauber Heusenstamm",
-   "pre": "",
-   "stadt": "heusenstamm",
-   "url": "https://www.heusenstamm.de/de/freizeit-und-kultur/veranstaltungen/veranstaltungskalender",
-   "ab": "2026-12-06"
-  },
-  {
    "key": "auto|langen|weihnachtsmarkt|2027-05-02",
    "start": "2027-05-02",
    "ende": "2027-05-02",
@@ -112,7 +102,27 @@
    "pre": "",
    "stadt": "langen",
    "url": "https://www.langen.de/de/feste-und-maerkte.html",
-   "ab": "2026-12-05"
+   "ab": "2026-12-07"
+  },
+  {
+   "key": "auto|heusenstamm|weihnachtsmarkt|2026-12-13",
+   "start": "2026-12-13",
+   "ende": "2026-12-13",
+   "name": "Weihnachtsmarkt Heusenstamm",
+   "pre": "",
+   "stadt": "heusenstamm",
+   "url": "https://www.heusenstamm.de/de/freizeit-und-kultur/veranstaltungen/veranstaltungskalender",
+   "ab": "2026-12-07"
+  },
+  {
+   "key": "auto|heusenstamm|winterzauber|2026-12-28",
+   "start": "2026-12-28",
+   "ende": "2026-12-29",
+   "name": "Winterzauber Heusenstamm",
+   "pre": "",
+   "stadt": "heusenstamm",
+   "url": "https://www.heusenstamm.de/de/freizeit-und-kultur/veranstaltungen/veranstaltungskalender",
+   "ab": "2026-12-07"
   }
  ]
 }

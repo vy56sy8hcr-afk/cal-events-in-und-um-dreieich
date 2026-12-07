@@ -1,6 +1,10 @@
 # Aenderungen der ICS, neueste oben. Zeile: von | bis | ? | Titel | Notiz
 # ENTFERNT = aus der ICS verschwunden (auch durch das wandernde Zeitfenster)
 
+== Stand 2026-12-07 ==
+NEU
+2026-12-13 | 2026-12-13 | ? | 🎅🏼Weihnachtsmarkt Heusenstamm
+
 == Stand 2026-12-06 ==
 ENTFERNT
 2026-06-05 | 2026-06-07 | ? | Stadtteilfest Zeppelinheim N-I
