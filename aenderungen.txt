@@ -1,6 +1,13 @@
 # Aenderungen der ICS, neueste oben. Zeile: von | bis | ? | Titel | Notiz
 # ENTFERNT = aus der ICS verschwunden (auch durch das wandernde Zeitfenster)
 
+== Stand 2026-12-08 ==
+NEU
+2026-12-27 | 2026-12-28 | ? | 🎅🏼Winterzauber Heusenstamm | 16 – 21 Uhr, Marktplatz Einkaufszentrum Alte Linde, Leibnizstraße
+GEÄNDERT
+alt: 2026-12-28 | 2026-12-29 | ? | 🎅🏼Winterzauber Heusenstamm | 16 – 21 Uhr, Marktplatz Einkaufszentrum Alte Linde, Leibnizstraße
+neu: 2026-12-28 | 2026-12-28 | ? | 🎅🏼Winterzauber Heusenstamm | 16 – 21 Uhr, Marktplatz Einkaufszentrum Alte Linde, Leibnizstraße
+
 == Stand 2026-12-07 ==
 NEU
 2026-12-13 | 2026-12-13 | ? | 🎅🏼Weihnachtsmarkt Heusenstamm
