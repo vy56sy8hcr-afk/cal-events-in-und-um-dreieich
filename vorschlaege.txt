@@ -1,9 +1,6 @@
-# Vorschlaege, Stand 2026-12-08. Neue Treffer werden unten angefuegt, alte bleiben stehen.
+# Vorschlaege, Stand 2026-12-09. Neue Treffer werden unten angefuegt, alte bleiben stehen.
 # Zeile mit #> = Hinweis zur Quelle. Die Zeile darunter kopierst du in eigene_termine.txt (Titel und Emoji anpassen).
 # Nicht gewollt? Begriff in ablehnungen.txt eintragen. Was im Kalender, in termine.json oder eigene_termine.txt steht, verschwindet von selbst.
-
-#> roedermark | Nikolausmarkt | - | https://roedermark.de/rathaus-politik/aktuelles/pressemitteilungen.html | Bis Zurücksetzen Stadtleben Nikolausmarkt: Klein und kompakt, heimelig fürs Herz Di. / 08.12.2026 „Das sollten wir unbedingt bewahren“, betonte Cheforganisator Werner Popp bei der
-2026-12-08 | 2026-12-08 | ? | Nikolausmarkt Rödermark | 
 
 #> heusenstamm | Kerb | - | https://www.heusenstamm.de/de/freizeit-und-kultur/veranstaltungen/veranstaltungskalender | 2027 HEUSENSTAMMER SOMMER: Kerb in Rembrücken — Kultur, Sport & Ehrenamt HEUSENSTAMMER SOMMER: Kerb in Rembrücken Kultur, Sport & Ehrenamt Dorfplatz Rembrücken,
 2027-09-11 | 2027-09-11 | ? | Kerb Heusenstamm | 
