@@ -1,9 +1,6 @@
-# Vorschlaege, Stand 2026-12-13. Neue Treffer werden unten angefuegt, alte bleiben stehen.
+# Vorschlaege, Stand 2026-12-14. Neue Treffer werden unten angefuegt, alte bleiben stehen.
 # Zeile mit #> = Hinweis zur Quelle. Die Zeile darunter kopierst du in eigene_termine.txt (Titel und Emoji anpassen).
 # Nicht gewollt? Begriff in ablehnungen.txt eintragen. Was im Kalender, in termine.json oder eigene_termine.txt steht, verschwindet von selbst.
-
-#> heusenstamm | Weihnachtsmarkt | - | https://www.heusenstamm.de/de/freizeit-und-kultur/veranstaltungen/veranstaltungskalender | Sonntag, 13. Dezember 2026 Weihnachtsmarkt Hofgut Patershausen — Bürger*innen-Stiftung Heusenstamm Weihnachtsmarkt Hofgut Patershausen Bürger*innen-Stiftung Heusenstamm Hofgut
-2026-12-13 | 2026-12-13 | ? | Weihnachtsmarkt Heusenstamm | 
 
 #> heusenstamm | Kerb | - | https://www.heusenstamm.de/de/freizeit-und-kultur/veranstaltungen/veranstaltungskalender | 2027 HEUSENSTAMMER SOMMER: Kerb in Rembrücken — Kultur, Sport & Ehrenamt HEUSENSTAMMER SOMMER: Kerb in Rembrücken Kultur, Sport & Ehrenamt Dorfplatz Rembrücken,
 2027-09-11 | 2027-09-11 | ? | Kerb Heusenstamm | 
