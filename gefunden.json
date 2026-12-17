@@ -67,17 +67,17 @@
    "vorlage": "adventsmarkt-seligenstadt"
   },
   {
-   "key": "main-kurisumasu-2026",
-   "start": "2026-12-12",
-   "ende": "2026-12-13",
-   "url": "https://main-kurisumasu.de/"
-  },
-  {
    "key": "gluehaepplerfest-2026-12-18",
    "start": "2026-12-18",
    "ende": "2026-12-18",
    "url": "https://www.klimaenergie-frm.de/Streuobst/Streuobst-Portal/Aktionskalender/",
    "vorlage": "gluehaepplerfest"
+  },
+  {
+   "key": "main-kurisumasu-2026",
+   "start": "2026-12-12",
+   "ende": "2026-12-13",
+   "url": "https://main-kurisumasu.de/"
   },
   {
    "key": "langener-markt-2026",
