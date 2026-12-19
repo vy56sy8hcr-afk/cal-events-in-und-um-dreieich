@@ -45,10 +45,10 @@ OK 2980 Zeichen https://www.mainhausen.de/
 OK 6213 Zeichen https://www.obertshausen.de/de/aktuelles-1/pressemitteilungen
 OK 1246 Zeichen https://www.kultur-obertshausen.de/
 OK 4109 Zeichen https://roedermark.de/rathaus-politik/aktuelles/pressemitteilungen.html
-OK 3149 Zeichen https://roedermark.de/kultur-freizeit/veranstaltungskalender.html
+OK 3077 Zeichen https://roedermark.de/kultur-freizeit/veranstaltungskalender.html
 OK 4910 Zeichen https://www.seligenstadt.de/rathaus-und-politik/aktuelles/pressemitteilungen/
 OK 2059 Zeichen https://www.seligenstadt.de/freizeit-und-kultur/veranstaltungen/
-OK 5100 Zeichen https://www.unser-seligenstadt.de/veranstaltungskalender
+OK 5369 Zeichen https://www.unser-seligenstadt.de/veranstaltungskalender
 OK 30606 Zeichen https://www.dietzenbach.de/Kultur-Freizeit/Freizeit-Bewegung/Veranstaltungskalender/
 OK 7673 Zeichen https://www.muehlheim.de/rathaus-politik/aktuelles/aktuelle-meldungen/
 OK 3469 Zeichen https://www.rodgau.de/Leben/Freizeit/Veranstaltungskalender/
@@ -60,7 +60,7 @@ OK 3715 Zeichen https://www.deutsche-fachwerkstrasse.de/Regionalstrecken_Staedte
 OK 4102 Zeichen https://www.deutsche-fachwerkstrasse.de/Regionalstrecken_Staedte/Vom-Westerwald-ueber-Lahntal-und-Taunus-zum-Main/Oberursel.html
 OK 3496 Zeichen https://www.deutsche-fachwerkstrasse.de/Regionalstrecken_Staedte/Vom-Westerwald-ueber-Lahntal-und-Taunus-zum-Main/Kronberg-im-Taunus.html
 OK 5100 Zeichen https://www.deutsche-fachwerkstrasse.de/Regionalstrecken_Staedte/Vom-Westerwald-ueber-Lahntal-und-Taunus-zum-Main/Frankfurt-am-Main-Stadtteil-Hoechst.html
-OK 11175 Zeichen https://www.klimaenergie-frm.de/Streuobst/Hessische-Apfelwein-und-Obstwiesenroute/
+OK 11192 Zeichen https://www.klimaenergie-frm.de/Streuobst/Hessische-Apfelwein-und-Obstwiesenroute/
 OK 4396 Zeichen https://www.klimaenergie-frm.de/Streuobst/Hessische-Apfelwein-und-Obstwiesenroute/Zwischen-Main-Taunus/Aktionskalender/Veranstaltungen-M%C3%A4rkte/
 OK 4103 Zeichen https://www.klimaenergie-frm.de/Streuobst/Hessische-Apfelwein-und-Obstwiesenroute/Main-Kinzig/Aktionskalender/
 OK 6105 Zeichen https://www.klimaenergie-frm.de/Streuobst/Hessische-Apfelwein-und-Obstwiesenroute/Wetterau/Aktionskalender/Veranstaltungen-M%C3%A4rkte/
@@ -78,4 +78,4 @@ OK 6732 Zeichen https://www.darmstadt-guide.de/veranstaltungen/
 OK 4342 Zeichen https://www.mainzer-johannisnacht.de/
 OK 5230 Zeichen https://diemainzerwinzer.de/sommerweinfeste/
 AUTO 1 Markt-Eintraege, GEFUNDEN 14
-VORSCHLAEGE 5 offen, davon 0 neu
+VORSCHLAEGE 0 offen, davon 0 neu

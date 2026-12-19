@@ -1,6 +1,14 @@
 # Aenderungen der ICS, neueste oben. Zeile: von | bis | ? | Titel | Notiz
 # ENTFERNT = aus der ICS verschwunden (auch durch das wandernde Zeitfenster)
 
+== Stand 2026-12-19 ==
+NEU
+2026-12-19 | 2026-12-19 | ? | ▼ 🎵After-Weihnachtsmarkt-Party Offenthal | Ab 22 Uhr, SUSGO-Halle, Offenthal\nVeranstalter: SUSGO\nwww.offenthal.de
+2027-06-11 | 2027-06-13 | ? | ▼🎈Owwedäler Gemaafest | Owwedäler Gemaafest im Alten Ort, Offenthal\nVeranstalter: Arbeitsgemeinschaft Offenthaler Vereine (AGO) und Ev. Kirchengemeinde\nwww.offenthal.de
+2027-09-11 | 2027-09-12 | ? | 🎈Kerb Heusenstamm | HEUSENSTAMMER SOMMER: Kerb in Rembrücken\nDorfplatz Rembrücken\nQuelle: Veranstaltungskalender Heusenstamm
+2027-10-09 | 2027-10-10 | ? | Mittelaltermarkt Heusenstamm | Schlossgelände, Im Herrngarten 1\nSonntag ab 11 Uhr, weitere Infos folgen\nQuelle: Veranstaltungskalender Heusenstamm
+2027-10-22 | 2027-10-22 | ? | ▼🎈Oktoberfest Götzenhain | Oktoberfest des HSV Götzenhain, voraussichtlich am 22.10.2027\nQuelle: www.hsv-goetzenhain.de/oktoberfest
+
 == Stand 2026-12-13 ==
 ENTFERNT
 2026-06-12 | 2026-06-14 | ? | 🎈Altstadtfest N-I
