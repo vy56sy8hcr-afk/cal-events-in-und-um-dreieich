@@ -1,6 +1,11 @@
 # Aenderungen der ICS, neueste oben. Zeile: von | bis | ? | Titel | Notiz
 # ENTFERNT = aus der ICS verschwunden (auch durch das wandernde Zeitfenster)
 
+== Stand 2026-12-20 ==
+ENTFERNT
+2026-06-19 | 2026-06-22 | ? | 🎈Ebbelwoifest Langen
+2026-06-19 | 2026-06-22 | ? | 🎈Johannisnacht Mainz
+
 == Stand 2026-12-19 ==
 NEU
 2026-12-19 | 2026-12-19 | ? | ▼ 🎵After-Weihnachtsmarkt-Party Offenthal | Ab 22 Uhr, SUSGO-Halle, Offenthal\nVeranstalter: SUSGO\nwww.offenthal.de
@@ -70,7 +75,3 @@ ENTFERNT
 == Stand 2026-11-22 ==
 ENTFERNT
 2026-05-21 | 2026-05-24 | ? | 🎈Schlossgrabenfest Darmstadt
-
-== Stand 2026-11-19 ==
-ENTFERNT
-2026-11-21 | 2026-11-21 | ? | 🎅🏼Adventsmarkt Heusenstamm
