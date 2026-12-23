@@ -1577,4 +1577,16 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 DESCRIPTION:Beginn 15.11 Uhr
 END:VEVENT
+BEGIN:VEVENT
+UID:dedf29bc-2354-5ea4-95ed-da6e7c83de00@events-dreieich
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280423
+DTEND;VALUE=DATE:20280424
+SUMMARY:! Achtung: weißer Sonntag
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DESCRIPTION:In der katholischen Kirche ist der Weiße Sonntag traditionell
+  der Tag für die gemeinsame feierliche Erstkommunion der Kinder. Ist som
+ it für verkaufsoffenen Feiertag sehr problematisch !
+END:VEVENT
 END:VCALENDAR
