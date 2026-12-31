@@ -60,10 +60,3 @@ ENTFERNT
 == Stand 2026-12-04 ==
 ENTFERNT
 2026-06-03 | 2026-06-07 | ? | ▼ 🍷Weinfest Bürgerpark Sprendlingen | Weinfest im Bürgerpark Sprendlingen\nVeranstalter: AKTIVes Dreieich e.V.\nbeginnt immer 1 Tag vor Fronleichnam
-
-== Stand 2026-11-30 ==
-NEU
-2026-11-28 | 2026-11-30 | ? | —>🎅🏼Adventsmarkt Seligenstadt (28.11. - 2o.12.2o26) | Adventsmarkt Seligenstadt\nwww.deutsche-fachwerkstrasse.de/Themen/Weihnachtsmaerkte.html
-2026-12-18 | 2026-12-20 | ? | <—🎅🏼Adventsmarkt Seligenstadt (28.11. - 2o.12.2o26) | Adventsmarkt Seligenstadt\nwww.deutsche-fachwerkstrasse.de/Themen/Weihnachtsmaerkte.html
-ENTFERNT
-2026-05-29 | 2026-06-01 | ? | 🎈Brunnenfest Oberursel
