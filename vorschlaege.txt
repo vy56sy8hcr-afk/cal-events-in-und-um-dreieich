@@ -1,7 +1,4 @@
-# Vorschlaege, Stand 2027-01-01. Neue Treffer werden unten angefuegt, alte bleiben stehen.
+# Vorschlaege, Stand 2027-01-02. Neue Treffer werden unten angefuegt, alte bleiben stehen.
 # Zeile mit #> = Hinweis zur Quelle. Die Zeile darunter kopierst du in eigene_termine.txt (Titel und Emoji anpassen).
 # Nicht gewollt? Begriff in ablehnungen.txt eintragen. Was im Kalender, in termine.json oder eigene_termine.txt steht, verschwindet von selbst.
-
-#> heusenstamm | Winterzauber | - | https://www.heusenstamm.de/de/freizeit-und-kultur/veranstaltungen/regelmaessige-veranstaltungen | Nikolausmark t: 04.+05.12. Winterzauber in der Alten Linde: 27.+28.12. Änderungen vorbehalten. Fachdienst Sport und Kultur Rathaussturm & Fastnachtsumzug Bahnhofsfest Kirchenlauf
-2027-12-27 | 2027-12-28 | ? | Winterzauber Heusenstamm | 
 
